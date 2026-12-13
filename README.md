@@ -31,8 +31,6 @@ TikTok · https://www.tiktok.com/@jafloresmtzugc
 
 Instagram · https://www.instagram.com/jafloresmtzugc
 
-YouTube · Aprende habilidades informáticas
-
 ---
 
 **JA · jafloresmtz** — Soluciones que resuelven.
